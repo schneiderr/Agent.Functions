@@ -1,0 +1,30 @@
+{
+  "rules": [
+    {
+      "when": {
+        "system": "CDCReady",
+        "status": "Approved",
+        "labels.contains": "access request"
+      },
+      "playbook": "grant_dataset_access",
+      "policy": "access_standard",
+      "inputs": {
+        "groupName": "SQL-Prod-DataReaders",
+        "ttlHours": "24"
+      }
+    },
+    {
+      "when": {
+        "system": "CDCReady",
+        "status": "Approved",
+        "labels.contains": "access request"
+      },
+      "playbook": "grant_entra_group",
+      "policy": "access_standard",
+      "inputs": {
+        "groupName": "SQL-Prod-DataReaders",
+        "ttlHours": "24"
+      }
+    }
+  ]
+}

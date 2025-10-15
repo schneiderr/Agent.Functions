@@ -1,0 +1,21 @@
+{
+  "ticketId": "IT-1234",
+  "system": "Jira",
+  "status": "Approved",
+  "requester": "sam@contoso.com",
+  "approver": "mgr@contoso.com",
+  "targetUser": "alice@contoso.com",
+  "action": "grant",
+  "resource": "EntraGroup",
+  "inputs": {
+    "groupName": "SQL-Prod-DataReaders",
+    "ttlHours": "24",
+    "justification": "Support on incident INC-555"
+  },
+  "labels": [
+    "access",
+    "prod"
+  ],
+  "environment": "prod",
+  "ticketLink": "https://jira/IT-1234"
+}

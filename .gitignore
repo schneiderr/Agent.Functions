@@ -1,0 +1,22 @@
+
+# Build
+bin/
+obj/
+out/
+dist/
+*.user
+*.suo
+*.svclog
+*.vscode
+.vs/
+
+# Local settings
+src/**/local.settings.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python caches if used
+__pycache__/
+*.pyc

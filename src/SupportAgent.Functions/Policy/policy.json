@@ -1,0 +1,21 @@
+{
+  "access_standard": {
+    "requires": [
+      "approver",
+      "inputs.justification",
+      "ticketLink"
+    ],
+    "allowedGroups": [
+      "SQL-Prod-DataReaders",
+      "App-Dev-Readers"
+    ],
+    "denyIf": [
+      {
+        "field": "environment",
+        "equals": "prod",
+        "unless": "labels.contains:approved-prod"
+      }
+    ],
+    "maxTtlHours": 72
+  }
+}
